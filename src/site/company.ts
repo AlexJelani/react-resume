@@ -48,7 +48,7 @@ export const oishiscan = {
     tagline: 'Read Japanese food labels in English.',
     icon: '/apps/oishiscan/icon.png',
     supportEmail: company.supportEmail,
-    policyDate: 'November 22, 2026',
+    policyDate: 'December 10, 2026',
     termsDate: 'November 23, 2026',
     freeScansPerDay: 3,
     proFairUsePerDay: 50,
