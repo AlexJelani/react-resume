@@ -15,7 +15,7 @@ const PrivacyPage: React.FC = () => {
                 <p>
                     OishiScan is made by {company.founder} ({company.legalName}), {company.location}. This policy
                     explains what the app collects, why, who helps us run it, and how you can delete your data.
-                    We have no ads, and we never sell your data.
+                    The app shows no ads, and we never sell your data.
                 </p>
 
                 <h2>What we collect</h2>
@@ -39,6 +39,12 @@ const PrivacyPage: React.FC = () => {
                         daily calorie and macro goals).
                     </li>
                     <li>
+                        <strong>How you use the app.</strong> From version 1.1.0, the app records anonymous usage
+                        events, such as finishing setup, opening the scanner, a successful scan and seeing the Pro
+                        screen, together with your phone's advertising ID. See{' '}
+                        <a href="#usage">Usage statistics and the advertising ID</a>.
+                    </li>
+                    <li>
                         <strong>Your plan.</strong> Whether you have OishiScan Pro, when it ends, and how many
                         free scans you used today.
                     </li>
@@ -46,9 +52,11 @@ const PrivacyPage: React.FC = () => {
 
                 <h2>How we use it</h2>
                 <p>
-                    Only to run the app: to read your photos, show results in English, keep your log and goals,
-                    count free scans, and unlock Pro. We do not use your data for advertising, and we do not
-                    build profiles about you.
+                    To run the app: to read your photos, show results in English, keep your log and goals, count
+                    free scans, and unlock Pro. We also use the usage events to see where people get stuck, and to
+                    measure which of our own ads for OishiScan bring people who actually use it. We do not show
+                    ads in the app, we do not sell your data, and your photos, log and goals are never used for
+                    advertising.
                 </p>
 
                 <h2>Who helps us run the app</h2>
@@ -68,6 +76,12 @@ const PrivacyPage: React.FC = () => {
                         advertise to you.
                     </li>
                     <li>
+                        <strong>Google Analytics for Firebase</strong> receives the usage events and the
+                        advertising ID described below, and shares conversions (such as a first scan) with our{' '}
+                        <strong>Google Ads</strong> account, so Google can tell which ads led to people using the
+                        app.
+                    </li>
+                    <li>
                         <strong>RevenueCat</strong> keeps track of subscriptions. It receives your random user ID
                         and your purchase records, not your photos or your log.
                     </li>
@@ -76,6 +90,25 @@ const PrivacyPage: React.FC = () => {
                         details.
                     </li>
                 </ul>
+
+                <h2 id="usage">Usage statistics and the advertising ID</h2>
+                <p>
+                    From version 1.1.0, OishiScan uses Google Analytics for Firebase. It records which steps of
+                    the app you reach (for example, finishing setup, allowing the camera, a successful scan,
+                    seeing or closing the Pro screen, a purchase), basic device information (model, Android or
+                    iOS version, app version, country) and your phone's advertising ID. It does not receive your
+                    photos, what you scanned, your food log, your goals, your name or your email.
+                </p>
+                <p>
+                    We use this to improve the app and to measure our own ads for OishiScan. Google processes it
+                    under its own policies, and Google Analytics keeps it for up to 14 months.
+                </p>
+                <p>
+                    You can reset or delete your advertising ID at any time. On Android, open{' '}
+                    <strong>Settings → Security &amp; privacy → More privacy settings → Ads</strong> (the path
+                    varies by phone). On iPhone, OishiScan does not ask to track you, so the advertising ID is
+                    not shared.
+                </p>
 
                 <h2>Meal reminders</h2>
                 <p>
@@ -110,8 +143,8 @@ const PrivacyPage: React.FC = () => {
 
                 <h2>What we do not collect</h2>
                 <p>
-                    We do not collect your contacts or your location, and we only have your name if you sign in with Google. We use no advertising or
-                    tracking tools.
+                    We do not collect your contacts or your precise location, and we only have your name if you
+                    sign in with Google. There are no ads in the app, and we do not sell or rent your data.
                 </p>
 
                 <h2>Your rights</h2>
