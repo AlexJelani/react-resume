@@ -59,14 +59,13 @@ export const oishiscan = {
     tripPassDays: 30,
 };
 
-// Milestub's own site has its home page, web app and policy pages.
+// Milestub's page is on the studio site. Its policy pages are hosted with the app.
 export const milestub = {
     name: 'Milestub',
     tagline: 'Know before your points expire.',
     icon: '/apps/milestub/icon.png',
     play: 'https://play.google.com/store/apps/details?id=com.mightlightlabs.milestub',
-    // Becomes https://milestub.mightlightlabs.com once that address opens.
-    site: 'https://milestub-app.web.app',
+    site: 'https://mightlightlabs.com/milestub/',
     privacy: 'https://milestub-90f6e.web.app/privacy',
     deleteAccount: 'https://milestub-90f6e.web.app/delete-account',
 };
