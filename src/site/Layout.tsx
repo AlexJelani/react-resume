@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { company, studio } from './company';
+import { company, milestub, studio } from './company';
 
 const Logo: React.FC = () => (
     <Link to="/" className="logo" aria-label={`${company.displayName} home`}>
@@ -131,6 +131,20 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
                             </li>
                             <li>
                                 <Link to="/oishiscan/delete-account">Delete your account</Link>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p className="footer-head">Milestub</p>
+                        <ul>
+                            <li>
+                                <a href={milestub.site}>About the app</a>
+                            </li>
+                            <li>
+                                <a href={milestub.privacy}>Privacy Policy</a>
+                            </li>
+                            <li>
+                                <a href={milestub.deleteAccount}>Delete your account</a>
                             </li>
                         </ul>
                     </div>

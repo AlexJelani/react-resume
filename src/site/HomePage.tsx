@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { clearly, company, janetsLight, oishiscan, studio } from './company';
+import { clearly, company, janetsLight, milestub, oishiscan, studio } from './company';
 import usePageTitle from './usePageTitle';
 import profile from '../assets/images/profile.jpeg';
 
@@ -55,6 +55,23 @@ const HomePage: React.FC = () => {
                         Made by {studio.name}, our app studio.
                     </p>
                     <div className="app-grid">
+                        <article className="card app-card featured">
+                            <img src={milestub.icon} alt="" className="app-icon" width={72} height={72} />
+                            <div>
+                                <span className="badge">Now on Google Play and the web</span>
+                                <h3>{milestub.name}</h3>
+                                <p className="tagline">{milestub.tagline}</p>
+                                <p>
+                                    Keeps your airline miles and hotel points in one place. Add a balance from
+                                    a screenshot, see what expires first, and get reminders before the date.
+                                </p>
+                                <div className="link-row">
+                                    <a href={milestub.play}>Google Play</a>
+                                    <a href={milestub.site}>Website</a>
+                                    <a href={milestub.privacy}>Privacy</a>
+                                </div>
+                            </div>
+                        </article>
                         <article className="card app-card featured">
                             <img src={janetsLight.icon} alt="" className="app-icon" width={72} height={72} />
                             <div>
